@@ -1,0 +1,39 @@
+{
+  "summary": "1 layering chains",
+  "chains": [
+    {
+      "path": [
+        "A",
+        "B",
+        "C"
+      ],
+      "amount": 9800.0,
+      "steps": [
+        2,
+        3
+      ]
+    }
+  ],
+  "ml_risk": {
+    "summary": "4 ML scores",
+    "scores": [
+      {
+        "index": 0,
+        "risk": 0.6933
+      },
+      {
+        "index": 1,
+        "risk": 0.7947
+      },
+      {
+        "index": 2,
+        "risk": 0.7788
+      },
+      {
+        "index": 3,
+        "risk": 0.7788
+      }
+    ]
+  },
+  "run_id": 1
+}
