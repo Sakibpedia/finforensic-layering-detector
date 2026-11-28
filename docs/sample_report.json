@@ -1,0 +1,17 @@
+{
+  "summary": "1 layering chains",
+  "chains": [
+    {
+      "path": [
+        "A",
+        "B",
+        "C"
+      ],
+      "amount": 9800.0,
+      "steps": [
+        2,
+        3
+      ]
+    }
+  ]
+}
